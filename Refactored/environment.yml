@@ -63,4 +63,3 @@ dependencies:
       - pygame==2.6.1
       - shapely==2.0.7
       - PyYAML==6.0
-prefix: /home/akonst08/.conda/envs/conda-env
